@@ -11,6 +11,17 @@
 ServerEvents.recipes(event => {
     event.recipes.gtceu.microverse("normal_microverse_projection")
         .itemInputs("kubejs:universe_creation_data", "64x monilabs:quantum_flux", "64x monilabs:quantum_flux")
+        .circuit(1)
+        .requiredMicroverse(0) // None
+        .updateMicroverse(1) // Normal
+        .addData("projector_tier", 1)
+        .EUt(GTValues.VHA[GTValues.HV])
+        .duration(1000) // 50s, half the duration of a T1 mission
+        .blacklistMicroverseParallels()
+
+    event.recipes.gtceu.microverse("normal_microverse_reset")
+        .itemInputs("kubejs:universe_creation_data", "64x monilabs:quantum_flux", "64x monilabs:quantum_flux")
+        .circuit(2)
         .updateMicroverse(1) // Normal
         .addData("projector_tier", 1)
         .EUt(GTValues.VHA[GTValues.HV])
